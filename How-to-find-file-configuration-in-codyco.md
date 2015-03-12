@@ -6,8 +6,11 @@ In `codyco-superbuild/libraries/yarpWholeBodyInterface/app/robots/`**NAME_ROBOT*
 In `codyco-superbuild/build/install/share/codyco/robots/`**NAME_ROBOT**`/yarpWholeBodyInterface.ini`
 
 ### WBI Configuration
+- **SRC**
 This is placed in 
 `codyco-superbuild/main/WBIToolbox/libraries/wbInterface/conf/wholeBodyInterfaceToolbox/wholeBodyInterfaceToolbox.ini`
+- **BUILD**
+`codyco-superbuild/build/install/share/codyco/contexts/wholeBodyInterfaceToolbox/wholeBodyInterfaceToolbox.ini`
 
 and you can read:
 ```
